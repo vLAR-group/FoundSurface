@@ -45,7 +45,7 @@ Download the trained checkpoints from
 [Google Drive](https://drive.google.com/drive/folders/1T-L7KuJuVyTzn0EpnpcR8iomA1baRMeh?usp=sharing):
 
 ```
-FoundSurface_checkpoints/
+FoundSurface-1.3B_checkpoints/
 ├── stage1_rec_net/dpt_ckpt_0000099.pth     # stage-1 rec-net / sampler (791 MiB)
 └── stage2_raylet/dpt_ckpt_0000049.pth      # stage-2 raylet (630 MiB)
 ```
