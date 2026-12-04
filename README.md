@@ -7,7 +7,7 @@
     <a href="https://arxiv.org/abs/2611.34128"><img src="https://img.shields.io/badge/arXiv-2611.34128-b31b1b.svg" alt="arXiv"></a>
     <a href="https://vlar-group.github.io/FoundSurface.html"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project Page"></a>
     <a href="https://vlar-group.github.io/FoundSurface/static/paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-green" alt="Paper"></a>
-    <a href="https://github.com/vLAR-group/FoundSurface"><img src="https://img.shields.io/badge/Code-GitHub-black" alt="Code"></a>
+    <a href="https://huggingface.co/spaces/MGTK/FoundSurface"><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-black'></a>
     <a href="https://drive.google.com/drive/folders/1T-L7KuJuVyTzn0EpnpcR8iomA1baRMeh?usp=sharing"><img src="https://img.shields.io/badge/Checkpoints-Google%20Drive-yellow" alt="Checkpoints"></a>
     <a href="#license"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg" alt="License"></a>
   </p>
